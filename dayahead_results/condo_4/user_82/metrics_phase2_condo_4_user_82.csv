@@ -1,0 +1,2 @@
+model,mode,split,mae_hour_circ,rmse_hour_circ,r2,n_samples
+XGBRegressor_phase2_circ,regression,test_pos,3.9461333751678467,5.160887241363525,-0.6062895059585571,69

@@ -1,0 +1,2 @@
+condo_id,user_id,phase3_method,start_time_mode,lookback_days,cutoff_date,phase1_thr,phase1_bacc_val,operational_precision,operational_recall,elr_early,elr_late,qeb_start_q10_h,qeb_start_q50_h,qeb_start_q90_h,udr,odr,drb,ues,oes,erb,scr_tol_hours,scr,ens_kwh,ens_rate
+2,366,rf,regression,7,2025-02-01 00:00:00,0.3,0.7083333333333333,0.25,0.19047619047619047,0.125,0.5,-1.5213932418823228,1.0007435480753593,4.6157154210408535,0.375,0.5,1.269017385611928,0.2218260284130598,0.6451113457209185,1.7744504001462054,2.0,0.11904761904761904,1157.609515489418,0.8683265315151469

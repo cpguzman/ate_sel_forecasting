@@ -1,0 +1,21 @@
+Run configuration
+CONDO_ID=5
+USER_IDS=[32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 91, 102, 304, 305, 546]
+CUTOFF_DATE=2025-02-01 00:00:00
+LOOKBACK_DAYS=7
+START_TIME_MODE=regression
+PHASE3_METHOD=rf
+PHASE3_KNN_K=5
+
+KPI settings
+SCR_TOL_HOURS=2.0
+ELR_TOL_HOURS=1.0
+DUR_TOL_HOURS=1.0
+QEB_Q_LOW=0.1
+QEB_Q_MED=0.5
+QEB_Q_HIGH=0.9
+
+Feature lists
+PHASE1_FEATURE_COLUMNS=['duration_h_last_session', 'end_hour_sin_last_session', 'end_hour_cos_last_session', 'weekday_sin_today', 'weekday_cos_today', 'is_weekend_today', 'sessions_7d', 'hours_since_last_session', 'energy_last_session_kwh', 'energy_current_session_kwh', 'session_ongoing_flag']
+PHASE2_FEATURE_COLUMNS=['duration_h_last_session', 'end_hour_sin_last_session', 'end_hour_cos_last_session', 'weekday_sin_today', 'weekday_cos_today', 'is_weekend_today', 'sessions_7d', 'hours_since_last_session', 'energy_last_session_kwh', 'energy_current_session_kwh', 'session_ongoing_flag', 'start_hour_sin_last_session', 'start_hour_cos_last_session', 'gap_days_last_session', 'gap_per_kwh_last_session', 'duration_h_prev2_session', 'energy_prev2_session_kwh', 'start_hour_sin_prev2_session', 'start_hour_cos_prev2_session', 'duration_h_prev3_session', 'energy_prev3_session_kwh', 'start_hour_sin_prev3_session', 'start_hour_cos_prev3_session']
+PHASE3_BASE_FEATURE_COLUMNS=['weekday_sin_today', 'weekday_cos_today', 'is_weekend_today', 'hours_since_last_session', 'duration_h_last_session', 'energy_last_session_kwh', 'energy_current_session_kwh', 'gap_days_last_session', 'gap_per_kwh_last_session']

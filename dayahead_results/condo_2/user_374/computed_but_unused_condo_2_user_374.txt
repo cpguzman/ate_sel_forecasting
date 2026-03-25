@@ -1,0 +1,7 @@
+Computed but currently unused columns:
+- avg_duration_30d
+- avg_energy_30d
+- day
+- first_end_time
+- first_start_time
+- sessions_30d

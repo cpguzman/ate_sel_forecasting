@@ -1,0 +1,2 @@
+phase3_method,mae_energy_kwh,rmse_energy_kwh,r2_energy,mae_duration_h,rmse_duration_h,r2_duration,n_samples
+rf,10.91460354644326,14.24696987271628,-0.6156008788898073,3.70500283844471,4.681968883722523,-0.6597149666208662,18
